@@ -39,18 +39,18 @@
 <p>3.1. <b>Purpose 1. Screening.</b> Analysing heartbeat recordings and delivering results; the Bot's replies that take into account the health information you gave when getting acquainted; PDF reports with an AI interpretation; result history, trend chart and reminders; user support. Without consent to this purpose the Service cannot work: the Bot does not accept or store recordings.</p>
 <p>3.2. <b>Purpose 2. Improving the analysis model.</b> Using heartbeat recordings and the results of their analysis to train, test and improve the analysis model. For this purpose the Telegram ID, the name you gave the Bot and profile names are removed from the recordings and results; a recording and its result are accompanied only by a random internal identifier. In our storage the recordings remain linked to your account, which is why we do not call them anonymised.</p>
 <!-- TODO(owner): which profile data (age, sex, BMI, health status, diagnosis or complaints text) accompany a recording used for model improvement, and who uses it (ML side): not defined in the code. -->
-<p>3.3. Consent to purpose 2 is not a condition for using the Service. You can refuse it at any time in the Bot's menu (section 8); this does not limit screening and does not affect the price.</p>
+<p>3.3. Purpose 2 is off by default and is not a condition for using the Service. Consent to it is given separately: by turning on the «🧠 Data for training» item in the Bot's menu (section 9). Until you turn it on, your recordings are not used for purpose 2. Refusing does not limit screening and does not affect the price.</p>
 
 <h2>4. Personal data covered</h2>
 <table>
   <tr><th>Category</th><th>Contents</th><th>Purposes</th></tr>
   <tr><td>Account</td><td>Numeric Telegram ID, interface language, the name you gave the Bot (or the name from your Telegram profile if you chose it with the button), the dates on which you accepted the documents and gave consents</td><td>1</td></tr>
   <tr><td>Information about yourself (getting acquainted with the Bot)</td><td>Sex, age (the year of birth is stored), weight, height, health status (diagnosed, complaints, all fine), the text of the diagnosis or complaints, an urgency flag for the complaints. The same information about another person if you enter it in their profile</td><td>1; for purpose 2 <span class="todo">TODO: not defined</span></td></tr>
-  <tr><td>Heartbeat recordings</td><td>Audio recordings (voice message, audio file, or the sound of a video message), their format and duration</td><td>1 and 2</td></tr>
-  <tr><td>Analysis results</td><td>Assessment of the heart sound pattern and its probabilities, heart rate, heart rate variability, systole and diastole duration, recording quality, warnings and explanations, the phonocardiogram image, PDF reports and the AI interpretation text in them</td><td>1 and 2</td></tr>
+  <tr><td>Heartbeat recordings</td><td>Audio recordings (voice message, audio file, or the sound of a video message), their format and duration</td><td>1; 2 if you have consented to purpose 2</td></tr>
+  <tr><td>Analysis results</td><td>Assessment of the heart sound pattern and its probabilities, heart rate, heart rate variability, systole and diastole duration, recording quality, warnings and explanations, the phonocardiogram image, PDF reports and the AI interpretation text in them</td><td>1; 2 if you have consented to purpose 2</td></tr>
   <tr><td>Profiles</td><td>The profile name you set (for example, "Mom")</td><td>1</td></tr>
 </table>
-<p>Recordings, analysis results, and information about health status, diagnosis and complaints are health data (a special category of personal data). Payment and usage data are processed on the basis of the Terms of Service and are described in the Privacy Policy.</p>
+<p>Recordings, analysis results, and information about health status, diagnosis and complaints are health data (a special category of personal data). Data is processed for purpose 2 only if you have consented to that purpose. Payment and usage data are processed on the basis of the Terms of Service and are described in the Privacy Policy.</p>
 
 <h2>5. Actions and methods of processing</h2>
 <p>5.1. You consent to the following actions: collection, recording, systematisation, accumulation, storage, clarification (updating, modification), retrieval, use, transfer (provision, access) to the persons listed in section 6, depersonalisation, blocking, deletion and destruction.</p>
@@ -77,8 +77,7 @@
 <!-- TODO(owner/lawyer): consent term; RU art. 9(4)(8) and KZ art. 8(4)(3) require one. Retention of everything except audio is still undefined in the policy. -->
 
 <h2>8. Withdrawal of consent and deletion of data</h2>
-<!-- TODO(owner): the menu label is "Data consent" today; finding 10 step B renames it ("Данные для обучения: вкл/выкл" in RU). Keep this text equal to the label that ships. -->
-<p>8.1. Consent to purpose 2 is withdrawn in the Bot's menu ("Data for training" item) or by writing to <a href="mailto:cardionix@gmail.com">cardionix@gmail.com</a>. After withdrawal your recordings are no longer used to improve the model, and each audio recording is deleted 30 days after the date of recording (recordings older than 30 days are deleted at the next scheduled check, which runs hourly). Analysis results are kept. You can switch this item back on in the menu. <span class="todo">TODO: what happens to data already handed over for model training is not defined</span></p>
+<p>8.1. Consent to purpose 2 is withdrawn by turning off the «🧠 Data for training» item in the Bot's menu or by writing to <a href="mailto:cardionix@gmail.com">cardionix@gmail.com</a>. After withdrawal your recordings are no longer used to improve the model, and each audio recording is deleted 30 days after the date of recording (recordings older than 30 days are deleted at the next scheduled check, which runs hourly). Analysis results are kept. You can consent again by turning the item back on. <span class="todo">TODO: what happens to data already handed over for model training is not defined</span></p>
 <p>8.2. The consent as a whole (purposes 1 and 2) is withdrawn by writing to <a href="mailto:cardionix@gmail.com">cardionix@gmail.com</a> from the same Telegram account or stating your Telegram ID. After withdrawal, the Service will not be able to analyse your recordings.</p>
 <p>8.3. After the consent as a whole is withdrawn, or upon a deletion request, we delete recordings, analysis results, images, PDF reports, information about yourself, profiles and account data within no more than 15 days of receiving the request and notify you of this. Payment records may be kept longer where this is necessary for accounting and for resolving payment disputes, as stated in the Privacy Policy.</p>
 <!-- TODO(owner): 15 days is chosen to meet the strictest deadline found (99-Z art. 10(2): 15 days; 94-V art. 8(7): 15 working days; 152-FZ art. 21(5): 30 days; RCW 19.373.040: 45 days). There is no production path to delete one user's data yet (finding 10, step B). -->
@@ -89,7 +88,7 @@
   <li>find out what data of yours we process and obtain a copy of it;</li>
   <li>request correction of inaccurate data;</li>
   <li>request deletion of your data (clause 8.3);</li>
-  <li>opt out of purpose 2 in the Bot's menu or by email, and withdraw the consent as a whole by email;</li>
+  <li>withdraw consent to purpose 2 by turning off the «🧠 Data for training» item in the Bot's menu or by email, and withdraw the consent as a whole by email;</li>
   <li>lodge a complaint with a data protection supervisory authority <span class="todo">TODO: depends on the governing law</span>.</li>
 </ul>
 <p>Send requests to <a href="mailto:cardionix@gmail.com">cardionix@gmail.com</a> from the same Telegram account or stating your Telegram ID.</p>
@@ -97,10 +96,11 @@
 
 <h2>9. How consent is given</h2>
 <div class="box">
-<p>9.1. The Bot's second message when getting acquainted contains links to the Terms of Service, the Privacy Policy and this consent. By sending your name in reply to that message (as text or with the button), you confirm that you have read this consent and give it for purposes 1 and 2 on the terms set out above.</p>
-<p>9.2. A message sent from your Telegram account is a simple electronic signature under the procedure provided for in section 2 of the Terms of Service. We keep the date and time the consent was given and the version of the consent.</p>
-<!-- TODO(owner/lawyer): 152-FZ art. 10(2)(1) requires written consent for health data; art. 9(4) equates it to an electronic document signed with an electronic signature; 63-FZ art. 6(2) recognises a simple electronic signature by agreement of the parties. Whether a Telegram message qualifies is for the lawyer. "Version of the consent" is not stored in the code today (only users.terms_accepted_at / consent_at). -->
-<p>9.3. If you do not agree, do not reply to the Bot's message. Without consent, the Bot does not accept or store recordings.</p>
+<p>9.1. <b>Consent to purpose 1.</b> The Bot's second message when getting acquainted contains links to the Terms of Service, the Privacy Policy and this consent. By sending your name in reply to that message (as text or with the button), you confirm that you have read this consent and give it for purpose 1 on the terms set out above. This message does not give consent to purpose 2.</p>
+<p>9.2. <b>Consent to purpose 2.</b> Consent to purpose 2 is given by a separate action: turning on the «🧠 Data for training» item in the Bot's menu after reading this consent. Turning the item off withdraws consent to purpose 2 (clause 8.1).</p>
+<p>9.3. A message or a button press in the Bot from your Telegram account is a simple electronic signature under the procedure provided for in section 2 of the Terms of Service. We keep the date and time each consent was given.</p>
+<!-- TODO(owner/lawyer): 152-FZ art. 10(2)(1) requires written consent for health data; art. 9(4) equates it to an electronic document signed with an electronic signature; 63-FZ art. 6(2) recognises a simple electronic signature by agreement of the parties. Whether a Telegram message or button press qualifies is for the lawyer. Code: users.terms_accepted_at = time of the O2 reply (purpose 1); users.consent_at set when purpose 2 is turned on, cleared when it is turned off (so earlier on/off history is not kept); no consent version is stored. -->
+<p>9.4. If you do not agree to purpose 1, do not reply to the Bot's message. Without consent to purpose 1, the Bot does not accept or store recordings.</p>
 </div>
 
 <h2>10. Changes to this consent</h2>

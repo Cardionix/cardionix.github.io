@@ -4,123 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cardionix: Privacy Policy</title>
-<link rel="alternate" hreflang="ru" href="https://cardionix.github.io/privacy">
-<link rel="alternate" hreflang="en" href="https://cardionix.github.io/en/privacy">
+<link rel="canonical" href="https://cardionix.elpislabs.net/privacy">
+<script>location.replace("https://cardionix.elpislabs.net/privacy" + location.hash);</script>
+<meta http-equiv="refresh" content="0; url=https://cardionix.elpislabs.net/privacy">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 <main>
-<header class="top">
-  <a class="brand" href="/">Cardionix</a>
-  <nav class="lang" aria-label="Язык / Language"><span class="current" aria-current="page">EN</span><a href="/privacy" hreflang="ru" lang="ru">RU</a></nav>
-</header>
-<nav class="docs"><a href="/en/terms">Terms of Service</a> · <a href="/en/consent">Consent to Data Processing</a></nav>
-
-<h1>Privacy Policy</h1>
-<p class="meta">Version 1.1 · Effective date: 30 October 2026</p>
-<!-- TODO(owner): the effective date must equal the actual publication date. -->
-<p class="box">This is an English translation of the Russian-language original published at <a href="/privacy">cardionix.github.io/privacy</a>. In the event of any discrepancy between the two versions, the Russian version prevails.</p>
-
-<h2>1. Who processes the data</h2>
-<p>1.1. Data controller: the Cardionix service ("we", "us"), operating the Cardionix Telegram bot (the "Bot"). Contact for data matters: <a href="mailto:cardionix@gmail.com">cardionix@gmail.com</a>.</p>
-<p>1.2. This Policy describes what data we collect when you use the Bot, why, where we store it, whom we share it with, and how you can control it. It supplements the <a href="/en/terms">Terms of Service</a>. The purposes, the data covered and the withdrawal procedure for consent to the processing of health data are set out in a separate document: the <a href="/en/consent">Consent to the Processing of Personal Data</a> (the "Consent").</p>
-
-<h2>2. Data we process</h2>
-<table>
-  <tr><th>Category</th><th>Contents</th></tr>
-  <tr><td>Telegram account data</td><td>Numeric Telegram ID, interface language, the name you gave the Bot (or the name from your Telegram profile if you chose it with the button), the source through which you reached the Bot (link parameter), referral code and the referring user, the dates on which you accepted the terms, used the free analysis and gave consents, and a flag showing that you blocked the Bot</td></tr>
-  <tr><td>Profiles</td><td>The profile name you set (for example, "Mom")</td></tr>
-  <tr><td>Information about yourself</td><td>Answers given when getting acquainted with the Bot and in the profile settings: sex, age (the year of birth is stored), weight, height, health status (diagnosed, complaints, all fine), the text of the diagnosis or complaints, an urgency flag for the complaints. The same information about another person if you enter it in their profile</td></tr>
-  <tr><td>Heartbeat recordings</td><td>The audio recordings you send (voice message, audio file, or the sound of a video message), their format and duration</td></tr>
-  <tr><td>Health data</td><td>Heartbeat recordings, the information about health status, diagnosis and complaints from "Information about yourself", and analysis results: assessment of the heart sound pattern and its probabilities, heart rate, heart rate variability, systole and diastole duration, recording quality, warnings and explanations, the phonocardiogram image, PDF reports and the AI interpretation text in them</td></tr>
-  <tr><td>Payments</td><td>Telegram payment ID, product, amount in Stars, payment status and the dates of payment, refund and subscription, movements of your check balance</td></tr>
-  <tr><td>Usage data</td><td>Events within the Bot (for example, starting the Bot, sending a recording, receiving a result, making a purchase), a log of notifications sent, the current state of the dialogue</td></tr>
-  <tr><td>Technical logs</td><td>Service operation records with an internal user identifier, without the Telegram ID and without health measurements</td></tr>
-</table>
-<p>We do not collect your phone number, surname, address, location, identity document or payment instrument details. The name you give the Bot can be any form of address, not necessarily your real name.</p>
-
-<h2>3. Purposes and legal bases</h2>
-<table>
-  <tr><th>Purpose</th><th>Data</th><th>Legal basis</th></tr>
-  <tr><td>Analysing recordings and delivering results, the Bot's replies that take into account information about yourself (including the urgency assessment of complaints), PDF reports, history and trends</td><td>Recordings, health data, information about yourself, profiles, account</td><td>The Consent (purpose 1, section 5) and performance of the Terms</td></tr>
-  <tr><td>Recording payments, balance and subscriptions; refunds</td><td>Payments, account</td><td>Performance of the Terms</td></tr>
-  <tr><td>Notifications: result ready, reminders to subscribers, subscription ending, referral bonus</td><td>Account, usage data</td><td>Performance of the Terms</td></tr>
-  <tr><td>Improving the analysis model</td><td>Recordings and results, without the Telegram ID, the name you gave the Bot, or profile names</td><td>The Consent (purpose 2), given separately by turning on the «🧠 Data for training» item in the Bot's menu; not given by default</td></tr>
-  <tr><td>Service analytics, abuse prevention, support</td><td>Usage data, technical logs</td><td>Legitimate interest in keeping the Service working and developing it</td></tr>
-</table>
-
-<h2>4. Where data is stored</h2>
-<!-- TODO(owner/lawyer): 152-FZ art. 18(5) (storage in Russia) and 94-V art. 12(2) (storage in Kazakhstan). -->
-<p>4.1. The database, recordings, images, and PDF reports are stored on a virtual server we rent (provider: Zomro). Country where the server is located: <span class="todo">TODO: not defined</span>.</p>
-<p>4.2. Encrypted backups of the database and files are planned to be stored in the Backblaze B2 cloud storage (EU region). <span class="todo">TODO: backups are not running yet</span>.</p>
-<p>4.3. The messages and recordings you send to the Bot pass through Telegram's servers.</p>
-<p>4.4. File names in storage contain only random identifiers, without the Telegram ID, names or profile names.</p>
-
-<h2>5. Health data</h2>
-<div class="box">
-<p>5.1. Heartbeat recordings, the results of their analysis, and information about health status, diagnosis and complaints are health data, a special category of personal data.</p>
-<p>5.2. Health data is processed on the basis of the Consent, which is a separate document. Consent is given by sending your name in reply to the Bot's second message when getting acquainted, which contains links to the Terms of Service, this Policy and the Consent (section 9 of the Consent). Without consent, the Bot does not accept or store recordings.</p>
-<p>5.3. The use of recordings to improve the model is a separate purpose of the Consent (purpose 2) and is not a condition for using the Service. Replying to the Bot's second message gives consent to screening (purpose 1) only. Purpose 2 is off by default: consent to it is given by turning on the «🧠 Data for training» item in the Bot's menu and withdrawn by turning it off. Without this consent, audio recordings are deleted 30 days after recording; the analysis result is kept.</p>
-<p>5.4. By recording another person in a separate profile, you confirm that you have obtained their consent, and, for a minor or a person lacking legal capacity, the consent of their legal representative.</p>
-<p>5.5. Health data is not used for advertising and is not sold.</p>
-<p>5.6. You may withdraw the Consent as a whole by writing to <a href="mailto:cardionix@gmail.com">cardionix@gmail.com</a>. After withdrawal, the Service will not be able to analyse your recordings, and the data is deleted as described in section 9.</p>
-</div>
-
-<h2>6. Recipients of data</h2>
-<table>
-  <tr><th>Recipient</th><th>What it receives</th><th>Why</th></tr>
-  <tr><td>Telegram</td><td>All messages and recordings in the Bot, payment and subscription data</td><td>Operating the Bot, Stars payments, subscriptions and refunds. Telegram processes data under its own privacy policy</td></tr>
-  <tr><td>OpenRouter (a language model access service; default model: DeepSeek)</td><td>When a PDF report is created: the measurements of one result, the explanation texts for it, and the age, sex, body mass index, health status, and diagnosis or complaints text of the person whose recording is analysed. When assessing the urgency of complaints: the complaints text only. Audio, the Telegram ID, the name and the profile name are not shared</td><td>The AI interpretation text in the PDF report; choosing the Bot's reply to complaints when getting acquainted. The final model provider to which OpenRouter routes the request: <span class="todo">TODO: not fixed</span></td></tr>
-  <tr><td>Analysis model server</td><td>The recording to be analysed</td><td>Producing the analysis result. Where and by whom the model is hosted: <span class="todo">TODO: not defined, the model is not connected yet</span></td></tr>
-  <tr><td>Zomro (hosting)</td><td>All stored data, as part of the server</td><td>Hosting the Service</td></tr>
-  <tr><td>Backblaze (backups, planned)</td><td>Encrypted backups</td><td>Recovery after a failure</td></tr>
-</table>
-<p>Who receives recordings for model improvement (purpose 2 of the Consent): <span class="todo">TODO: not defined</span>.</p>
-<p>OpenRouter is located in the USA; the final language model provider may be located in another country, including China. This cross-border transfer takes place on the basis of the Consent (clause 6.3 of the Consent).</p>
-<p>No external analytics or advertising services are used. Data may be disclosed in response to a lawful request from public authorities in cases provided for by applicable law.</p>
-
-<h2>7. Retention periods</h2>
-<table>
-  <tr><th>Data</th><th>Period</th></tr>
-  <tr><td>Audio recordings without consent to model improvement</td><td>Deleted 30 days after recording. The analysis result is kept</td></tr>
-  <tr><td>Audio recordings with consent to model improvement</td><td>For as long as the consent remains in effect; after withdrawal, deleted under the 30-days-from-recording rule</td></tr>
-  <tr><td>Analysis results, images, PDF reports, profiles, information about yourself, account data</td><td><span class="todo">TODO: period not defined</span></td></tr>
-  <tr><td>Payments and balance movements</td><td><span class="todo">TODO: period not defined</span></td></tr>
-  <tr><td>Usage events and technical logs</td><td><span class="todo">TODO: period not defined</span></td></tr>
-  <tr><td>Backups (once running)</td><td>Up to 6 months: daily backups are kept for 7 days, weekly backups for 4 weeks, monthly backups for 6 months</td></tr>
-</table>
-
-<h2>8. Your rights</h2>
-<p>You may:</p>
-<ul>
-  <li>find out what data of yours we hold and obtain a copy of it;</li>
-  <li>request correction of inaccurate data;</li>
-  <li>request deletion of your data (section 9);</li>
-  <li>withdraw the Consent as a whole (by email) or withdraw consent to the use of recordings for model improvement (by turning off the item in the Bot's menu or by email);</li>
-  <li>object to processing based on legitimate interest;</li>
-  <li>lodge a complaint with a data protection supervisory authority <span class="todo">TODO: depends on the governing law</span>.</li>
-</ul>
-<p>Send requests to <a href="mailto:cardionix@gmail.com">cardionix@gmail.com</a> from the same Telegram account or stating your Telegram ID, so that we can locate the data. Response time: <span class="todo">TODO: not defined</span>.</p>
-<!-- TODO(owner/lawyer): RU art. 20(1): 10 working days (+5); RCW 19.373.040(1)(g): 45 days and (h): an appeal process, absent here. -->
-
-<h2>9. Deletion of data</h2>
-<p>9.1. Self-service deletion of data in the Bot is not yet available. To delete your data, write to <a href="mailto:cardionix@gmail.com">cardionix@gmail.com</a>. We delete recordings, analysis results, images, PDF reports, information about yourself, profiles, and account data within no more than 15 days of receiving the request and notify you of this.</p>
-<!-- TODO(owner): 15-day deadline, same as consent clause 8.3; no production deletion path yet. -->
-<p>9.2. Payment records may be kept longer where this is necessary for accounting and for resolving payment disputes <span class="todo">TODO: period and scope not defined</span>.</p>
-<p>9.3. Deleted data may remain in encrypted backups until their retention period expires (section 7), but for no more than 6 months.</p>
-<p>9.4. Deleting a profile in the Bot does not delete its results: they remain in the history.</p>
-<p>9.5. Messages in your chat with the Bot are stored by Telegram; you can delete them using Telegram's own tools.</p>
-
-<h2>10. Data security</h2>
-<p>Access to the server and the database is restricted. The Telegram ID is not written to technical logs, health measurements, names and information about yourself do not appear in logs, and backups will be encrypted once running. Audio, the Telegram ID, the name and the profile name are never shared with the language model (section 6).</p>
-
-<h2>11. Changes to this Policy</h2>
-<p>We may amend this Policy. Each version is published on this page with a new version number and effective date. By continuing to use the Bot after that date, you accept the new version. Material changes to the processing of health data require new consent.</p>
-
-<h2>12. Contact</h2>
-<p>Cardionix · <a href="mailto:cardionix@gmail.com">cardionix@gmail.com</a></p>
-
-<footer>Version 1.1 · 30 October 2026</footer>
+<p>This document has moved: <a href="https://cardionix.elpislabs.net/privacy">cardionix.elpislabs.net/privacy</a></p>
 </main>
 </body>
 </html>
